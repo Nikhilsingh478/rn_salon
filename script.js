@@ -202,13 +202,13 @@ document.querySelectorAll(".spa-card").forEach((card) => {
 // Hours config (edit to change timings; use "Closed" as needed)
 // 0=Sun, 1=Mon, 2=Tue, 3=Wed, 4=Thu, 5=Fri, 6=Sat
 const hours = {
-  1: "09:00 – 19:00",
-  2: "09:00 – 19:00",
-  3: "09:00 – 19:00",
-  4: "09:00 – 19:00",
-  5: "09:00 – 20:00",
-  6: "10:00 – 18:00",
-  0: "10:00 – 16:00",
+  1: "10:00 AM – 10:00 PM",
+  2: "10:00 AM – 10:00 PM",
+  3: "10:00 AM – 10:00 PM",
+  4: "10:00 AM – 10:00 PM",
+  5: "10:00 AM – 10:00 PM",
+  6: "10:00 AM – 10:00 PM",
+  0: "10:00 AM – 10:00 PM",
 };
 
 (function populateHours() {
